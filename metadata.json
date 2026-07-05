@@ -1,0 +1,6 @@
+{
+  "name": "Unicoin Smart NFT Platform",
+  "description": "پلتفرم هوشمند یونی کوین - تولید و شخصی‌سازی آثار هنری با هوش مصنوعی جمینای، همراه با ابزار پیش‌بینی و تحلیل بازار NFT",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
